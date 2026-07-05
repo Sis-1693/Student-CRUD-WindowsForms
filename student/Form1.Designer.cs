@@ -46,28 +46,28 @@
             // 
             // textBox1
             // 
-            textBox1.Location = new Point(430, 12);
+            textBox1.Location = new Point(439, 136);
             textBox1.Name = "textBox1";
             textBox1.Size = new Size(150, 31);
             textBox1.TabIndex = 0;
             // 
             // textBox2
             // 
-            textBox2.Location = new Point(430, 67);
+            textBox2.Location = new Point(439, 198);
             textBox2.Name = "textBox2";
             textBox2.Size = new Size(150, 31);
             textBox2.TabIndex = 1;
             // 
             // textBox3
             // 
-            textBox3.Location = new Point(430, 120);
+            textBox3.Location = new Point(439, 260);
             textBox3.Name = "textBox3";
             textBox3.Size = new Size(150, 31);
             textBox3.TabIndex = 2;
             // 
             // textBox4
             // 
-            textBox4.Location = new Point(430, 169);
+            textBox4.Location = new Point(439, 327);
             textBox4.Name = "textBox4";
             textBox4.Size = new Size(150, 31);
             textBox4.TabIndex = 3;
@@ -75,7 +75,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(261, 9);
+            label1.Location = new Point(280, 142);
             label1.Name = "label1";
             label1.Size = new Size(104, 25);
             label1.TabIndex = 4;
@@ -84,7 +84,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(261, 67);
+            label2.Location = new Point(280, 204);
             label2.Name = "label2";
             label2.Size = new Size(136, 25);
             label2.TabIndex = 5;
@@ -93,7 +93,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.Location = new Point(261, 126);
+            label3.Location = new Point(277, 266);
             label3.Name = "label3";
             label3.Size = new Size(139, 25);
             label3.TabIndex = 6;
@@ -102,7 +102,7 @@
             // label4
             // 
             label4.AutoSize = true;
-            label4.Location = new Point(277, 175);
+            label4.Location = new Point(280, 327);
             label4.Name = "label4";
             label4.Size = new Size(120, 25);
             label4.TabIndex = 7;
@@ -110,7 +110,7 @@
             // 
             // button1
             // 
-            button1.Location = new Point(184, 238);
+            button1.Location = new Point(167, 370);
             button1.Name = "button1";
             button1.Size = new Size(130, 55);
             button1.TabIndex = 8;
@@ -125,19 +125,19 @@
             dataGridView1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView1.Location = new Point(10, 320);
+            dataGridView1.Location = new Point(10, 444);
             dataGridView1.MultiSelect = false;
             dataGridView1.Name = "dataGridView1";
             dataGridView1.ReadOnly = true;
             dataGridView1.RowHeadersWidth = 62;
             dataGridView1.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dataGridView1.Size = new Size(1180, 220);
+            dataGridView1.Size = new Size(1180, 96);
             dataGridView1.TabIndex = 9;
             dataGridView1.CellClick += dataGridView1_CellClick;
             // 
             // Update
             // 
-            Update.Location = new Point(353, 259);
+            Update.Location = new Point(348, 380);
             Update.Name = "Update";
             Update.Size = new Size(112, 34);
             Update.TabIndex = 10;
@@ -147,7 +147,7 @@
             // 
             // Delete
             // 
-            Delete.Location = new Point(492, 259);
+            Delete.Location = new Point(491, 380);
             Delete.Name = "Delete";
             Delete.Size = new Size(112, 34);
             Delete.TabIndex = 11;
@@ -157,7 +157,7 @@
             // 
             // Clear
             // 
-            Clear.Location = new Point(634, 259);
+            Clear.Location = new Point(631, 370);
             Clear.Name = "Clear";
             Clear.Size = new Size(112, 34);
             Clear.TabIndex = 12;

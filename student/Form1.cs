@@ -10,6 +10,7 @@ namespace student
     {
         string connectionString = "Server=127.0.0.1;Port=3306;Database=studentdb1;Uid=root;Pwd=;";
         private int studentId = 0;
+        private Image bgImage;
 
         public Form1()
         {
@@ -32,9 +33,10 @@ namespace student
         private void DesignForm()
         {
             // Form
-            this.Text = "🎓 Student Registration";
+            bgImage = Image.FromFile(@"Images\salu.png");
+            this.Text = "Student Management System";
             this.WindowState = FormWindowState.Maximized;
-            this.BackColor = Color.Firebrick;
+            this.BackColor = Color.WhiteSmoke;
             this.StartPosition = FormStartPosition.CenterScreen;
             this.Font = new Font("Segoe UI", 12);
 
@@ -49,7 +51,11 @@ namespace student
             foreach (Label lbl in labels)
             {
                 lbl.Font = new Font("Segoe UI", 18, FontStyle.Bold);
-                lbl.ForeColor = Color.White;
+
+                lbl.ForeColor = Color.Gold;     // Yellow
+                                                // ya
+                                                // lbl.ForeColor = Color.DarkBlue;
+
                 lbl.BackColor = Color.Transparent;
                 lbl.AutoSize = true;
             }
@@ -59,8 +65,14 @@ namespace student
 
             foreach (TextBox txt in txts)
             {
-                txt.Font = new Font("Segoe UI", 14);
+                txt.Font = new Font("Segoe UI", 14, FontStyle.Bold);
+
                 txt.Size = new Size(320, 40);
+
+                txt.BackColor = Color.White;
+
+                txt.ForeColor = Color.DarkBlue;
+
                 txt.BorderStyle = BorderStyle.FixedSingle;
             }
 
@@ -97,6 +109,18 @@ namespace student
             Update.Text = "✏ UPDATE";
             Delete.Text = "🗑 DELETE";
             Clear.Text = "🧹 CLEAR";
+            dataGridView1.EnableHeadersVisualStyles = false;
+
+            dataGridView1.ColumnHeadersDefaultCellStyle.BackColor = Color.DarkRed;
+
+            dataGridView1.ColumnHeadersDefaultCellStyle.ForeColor = Color.White;
+
+            dataGridView1.ColumnHeadersDefaultCellStyle.Font =
+                new Font("Segoe UI", 12, FontStyle.Bold);
+
+            dataGridView1.ColumnHeadersHeight = 40;
+
+            dataGridView1.RowTemplate.Height = 35;
         }
 
         private void CenterControls()
@@ -126,13 +150,30 @@ namespace student
             Delete.Location = new Point(startX + 440, startY + 320);
 
             Clear.Location = new Point(startX + 660, startY + 320);
+            dataGridView1.Location = new Point(20, startY + 420);
+
+            dataGridView1.Size = new Size(
+                this.ClientSize.Width - 40,
+                this.ClientSize.Height - (startY + 450));
 
         }
 
         protected override void OnResize(EventArgs e)
         {
             base.OnResize(e);
-           // CenterControls();
+            CenterControls();
+
+        }
+        protected override void OnPaint(PaintEventArgs e)
+        {
+            base.OnPaint(e);
+
+            if (bgImage != null)
+            {
+                e.Graphics.DrawImage(
+                    bgImage,
+                    new Rectangle(0, 0, this.ClientSize.Width, this.ClientSize.Height));
+            }
         }
 
         private void button1_Click(object sender, EventArgs e)
